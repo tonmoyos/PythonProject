@@ -1,8 +1,18 @@
-
 username=str(input("Enter your User Name: "))
-print(username)
+if username=="":
+    print("Please enter your User Name")
+else:
+    print(username)
+    
 userage=int(input("Enter youre Age:"))
-print(userage)
+if userage==0:
+    print("Please enter your Age")
+else:
+    print(userage)
 usercountry=str(input("Enter your Country: "))
-print(usercountry)
+if usercountry=="":
+    print("Please enter your Country")
+else:
+            print(usercountry)
+
 

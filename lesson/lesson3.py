@@ -1,4 +1,8 @@
 print("This is a mini program about a Python Lesson 3:")
+print("_________________________________________________________________________________")
+
+
+
 username=(input("Enter your User Name: "))
 if username == "" and len(username) ==0:
   print("Please enter your User Name")
@@ -36,7 +40,8 @@ if len(userphone) == 11:
     print("Your phone number is valid")
 
 
-  
+print("_________________________________________________________________________________")
+ 
 print("Your information is:")
 print("This is your name:" + username )
 print( "This is your password" + userpasswoprd)

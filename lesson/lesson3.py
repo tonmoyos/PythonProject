@@ -31,6 +31,10 @@ else:
 usercountry=(input("Enter your Country: "))
 
 userdateofbarth=(input("Enter your Date of Birth: "))
+userphone=(input("Enter your Phone Number: "))
+if len(userphone) == 11:
+    print("Your phone number is valid")
+
 
   
 print("Your information is:")
@@ -39,7 +43,7 @@ print( "This is your password" + userpasswoprd)
 print("Thank yor for using this programs and if you have any problems please contact us ")
 print("This is your age:" + str(userage))
 print("This is your country:" + usercountry)
-prtint("This is your date of birth:" + userdateofbarth)
+print("This is your date of birth:" + userdateofbarth)
 
 
 

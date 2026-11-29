@@ -7,24 +7,40 @@ if username == "" and len(username) ==0:
 else:
     print("Your name is: " + username)  
 
+
+
+
+
     userpasswoprd=(input("Enter Your Password:"))
 if userpasswoprd == " " and len(userpasswoprd) <= 0:
     print("Please enter your Password")
 else:
     print("Your are logged in successfully")
 
+
+
+
+
 userage=int(input("Enter your Age:"))
 if userage == 0:
     print("Please enter your Age")
 else:   
-    print("Your age is: " + str(userage))        
+    print("Your age is: " + str(userage))  
 
-    print("Your information is:")
-    print("This is your name:" + username )
-    print( "This is your password" + userpasswoprd)
-    print("Thank yor for using this programs and if you have any problems please contact us ")
 
-    pemail=(input("Enter your Email:"))
-    problem=(input("Enter your Problem:"))
-    print("Thank you for share your problem we will  solve the provlem as soon as possible and we will contact you via your email: " + pemail)
+usercountry=(input("Enter your Country: "))
+  
+print("Your information is:")
+print("This is your name:" + username )
+print( "This is your password" + userpasswoprd)
+print("Thank yor for using this programs and if you have any problems please contact us ")
+print("This is your age:" + str(userage))
+print("This is your country:" + usercountry)
+
+
+
+
+pemail=(input("Enter your Email:"))
+problem=(input("Enter your Problem:"))
+print("Thank you for share your problem we will  solve the provlem as soon as possible and we will contact you via your email: " + pemail)
     

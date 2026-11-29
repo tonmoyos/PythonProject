@@ -13,6 +13,12 @@ if userpasswoprd == " " and len(userpasswoprd) <= 0:
 else:
     print("Your are logged in successfully")
 
+userage=int(input("Enter your Age:"))
+if userage == 0:
+    print("Please enter your Age")
+else:   
+    print("Your age is: " + str(userage))        
+
     print("Your information is:")
     print("This is your name:" + username )
     print( "This is your password" + userpasswoprd)
@@ -21,3 +27,4 @@ else:
     pemail=(input("Enter your Email:"))
     problem=(input("Enter your Problem:"))
     print("Thank you for share your problem we will  solve the provlem as soon as possible and we will contact you via your email: " + pemail)
+    

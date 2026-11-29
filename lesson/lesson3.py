@@ -29,6 +29,9 @@ else:
 
 
 usercountry=(input("Enter your Country: "))
+
+userdateofbarth=(input("Enter your Date of Birth: "))
+
   
 print("Your information is:")
 print("This is your name:" + username )
@@ -36,6 +39,8 @@ print( "This is your password" + userpasswoprd)
 print("Thank yor for using this programs and if you have any problems please contact us ")
 print("This is your age:" + str(userage))
 print("This is your country:" + usercountry)
+prtint("This is your date of birth:" + userdateofbarth)
+
 
 
 

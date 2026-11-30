@@ -1,24 +1,27 @@
 print("--------------------------------------------------------------------------")
+print("--------------------------------------------------------------------------")
 
-nodes_3 = ['S', 'A', 'B', 'C', 'D', 'G']
-edges_3 = [
-    ('S', 'A'), ('S', 'D'),
-    ('A', 'B'),
-    ('B', 'C'),
-    ('C', 'G'),
-    ('D', 'G')
+n = 8
+e = 9
+arr = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']
+edges = [
+    ('A', 'B'), ('A', 'C'), ('A', 'D'),
+    ('B', 'E'), ('C', 'F'), ('D', 'G'),
+    ('E', 'H'), ('F', 'H'), ('G', 'H')
 ]
 
-n3 = len(nodes_3)
-adj_3 = [[0] * n3 for _ in range(n3)]
-idx_3 = {node: i for i, node in enumerate(nodes_3)}
+adj = [[0] * n for _ in range(n)]
+idx = {node: i for i, node in enumerate(arr)}
 
-for u, v in edges_3:
-    adj_3[idx_3[u]][idx_3[v]] = 1
+for u, v in edges:
+    adj[idx[u]][idx[v]] = 1
+    adj[idx[v]][idx[u]] = 1
 
-print("Graph (iii) Adjacency Matrix:")
-print("  ", " ".join(nodes_3))
-for i, row in enumerate(adj_3):
-    print(f"{nodes_3[i]}: ", row)
+print("Graph (i) Adjacency Matrix:")
+print("  ", " ".join(arr))
+for i, row in enumerate(adj):
+    print(f"{arr[i]}: ", row)
+
+print("--------------------------------------------------------------------------")
 
 print("--------------------------------------------------------------------------")

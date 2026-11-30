@@ -1,28 +1,29 @@
 
 print("labtask4")
 print("--------------------------------------------------------------------------")
+print("--------------------------------------------------------------------------")
 
-
-
-nodes_4 = ['S', 'A', 'B', 'C', 'E', 'H']
-edges_4 = [
-    ('S', 'A'), ('S', 'C'),
+n = 6
+e = 7
+arr = ['S', 'A', 'B', 'C', 'E', 'H']
+edges = [
+    ('S', 'A'), ('S', 'H'),
     ('A', 'B'), ('A', 'E'),
-    ('B', 'H'),
-    ('C', 'B'), ('C', 'E'),
-    ('E', 'C')
+    ('B', 'E'), ('B', 'H'),
+    ('C', 'E')
 ]
 
-n4 = len(nodes_4)
-adj_4 = [[0] * n4 for _ in range(n4)]
-idx_4 = {node: i for i, node in enumerate(nodes_4)}
+adj = [[0] * n for _ in range(n)]
+idx = {node: i for i, node in enumerate(arr)}
 
-for u, v in edges_4:
-    adj_4[idx_4[u]][idx_4[v]] = 1
+for u, v in edges:
+    adj[idx[u]][idx[v]] = 1
+    adj[idx[v]][idx[u]] = 1
 
 print("Graph (iv) Adjacency Matrix:")
-print("  ", " ".join(nodes_4))
-for i, row in enumerate(adj_4):
-    print(f"{nodes_4[i]}: ", row)
+print("  ", " ".join(arr))
+for i, row in enumerate(adj):
+    print(f"{arr[i]}: ", row)
 
+print("--------------------------------------------------------------------------")
 print("--------------------------------------------------------------------------")

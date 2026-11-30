@@ -1,3 +1,9 @@
+
+print("labtask4")
+print("--------------------------------------------------------------------------")
+
+
+
 nodes_4 = ['S', 'A', 'B', 'C', 'E', 'H']
 edges_4 = [
     ('S', 'A'), ('S', 'C'),
@@ -18,3 +24,5 @@ print("Graph (iv) Adjacency Matrix:")
 print("  ", " ".join(nodes_4))
 for i, row in enumerate(adj_4):
     print(f"{nodes_4[i]}: ", row)
+
+print("--------------------------------------------------------------------------")

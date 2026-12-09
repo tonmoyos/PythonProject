@@ -46,6 +46,7 @@ class CountdownApp:
         # --- Countdown Display ---
         self.time_label = tk.Label(
             root,
+            
             text="02:00",
             font=("Consolas", 42, "bold"),
             fg="#1f6feb"
